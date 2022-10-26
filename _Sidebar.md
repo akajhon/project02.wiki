@@ -1,0 +1,58 @@
+📚 **Índice** 📚
+
+***
+* 🏠 [**Home**]()
+* 📘 [**Descrição**]()
+* 💪 [**Team**]()
+
+***
+
+* 📚 [**Dicionário de Dados**]()
+* 📝 [**Casos de Uso**]()
+
+***
+
+* 🏷️ [**Especificação | CSU001**]()
+* 🏷️ [**Especificação | CSU002**]()
+* 🏷️ [**Especificação | CSU003**]()
+* 🏷️ [**Especificação | CSU004**]()
+* 🏷️ [**Especificação | CSU005**]()
+* 🏷️ [**Especificação | CSU006**]()
+
+***
+
+* 🗒 [**Diagrama de Classes**]()
+
+***
+
+* 👤 [**Sequência CSU001**]()
+* 👤 [**Sequência CSU002**]()
+* 👤 [**Sequência CSU003**]()
+* 👤 [**Sequência CSU004**]()
+* 👤 [**Sequência CSU005**]()
+* 👤 [**Sequência CSU006**]()
+
+***
+
+* 👨🏻‍🏫 [**Estado - Lavanderia**]()
+* 👨🏻‍🏫 [**Estado - Cliente**]()
+* 👨🏻‍🏫 [**Estado - Endereço**]()
+* 👨🏻‍🏫 [**Estado - Lavagem**]()
+* 👨🏻‍🏫 [**Estado - Pagamento**]()
+* 👨🏻‍🏫 [**Estado - Usuário**]()
+
+***
+
+* 👩🏻‍💻 [**Atividade - Operação Completa**]()
+* 👩🏻‍💻 [**Atividade - Pagamento**]()
+* 👩🏻‍💻 [**Atividade - Cadastro**]()
+
+***
+
+* 🔗[**Componentes**]()
+
+***
+
+* 🛠[**Implantação**]()
+
+***
