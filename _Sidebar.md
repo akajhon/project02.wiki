@@ -49,10 +49,10 @@
 
 ***
 
-* 🔗[**Componentes**]()
+* 🔗 [**Componentes**]()
 
 ***
 
-* 🛠[**Implantação**]()
+* 🛠 [**Implantação**]()
 
 ***
