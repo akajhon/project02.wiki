@@ -2,7 +2,7 @@
 
 ***
 * 🏠 [**Home**](https://github.com/akajhon/project02/wiki/)
-* 💪 [**Team**]()
+* 💪 [**Team**](https://github.com/akajhon/project02/wiki/Team)
 
 ***
 
