@@ -1,7 +1,7 @@
 📚 **Índice** 📚
 
 ***
-* 🏠 [**Home**]()
+* 🏠 [**Home**](https://github.com/akajhon/project02/wiki/)
 * 💪 [**Team**]()
 
 ***
