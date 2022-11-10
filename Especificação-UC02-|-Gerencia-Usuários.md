@@ -1,4 +1,4 @@
-||CSU002 - Gerencia Usuários|
+||UC02 - Gerencia Usuários|
 |:--|--|
 Atores | Usuário Master e Usuário Controlador
 Sumário | Realiza o gerenciamento de acessos dos usuários.
