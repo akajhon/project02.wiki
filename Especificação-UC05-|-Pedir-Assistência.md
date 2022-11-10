@@ -1,11 +1,11 @@
-||CSU005 - Pedir Assistência|
+||UC05 - Pedir Assistência|
 |:--|--|
 Atores | Usuário Controlador, Usuário Master e Equipe de assistência
 Sumário | Solicita assistência ao elevador
 Pré-Condições | O Usuário deverá ter seu cadastro realizado
 Pós-Condições | O sistema irá liberar o acesso ao devido andar
 Ponto de Inclusão | Não há nenhum ponto de inclusão
-Ponto de Extensão | Não há nenhum ponto de inclusão
+Ponto de Extensão | Não há nenhum ponto de extensão
 ----
 
 ### Fluxo Principal:
