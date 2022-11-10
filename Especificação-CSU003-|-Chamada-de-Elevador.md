@@ -35,9 +35,9 @@ Ponto de Extensão | UC04 - Identifica passageiro
 ----
 ### Fluxo de Exceção:
 ```
-7.1 - O Usuário seleciona um andar VIP
-7.1.2 - O sistema realiza o reconhecimento facial do usuário.
-7.1.3 - O sistema não reconhece o usuário como sendo um usuário VIP
-7.1.4 - O sistema não libera o acesso ao andar desejado
-7.1.5 - O sistema aguarda uma nova seleção de andar por parte do usuário.
+7.2 - O Usuário seleciona um andar VIP
+7.2.2 - O sistema realiza o reconhecimento facial do usuário.
+7.2.3 - O sistema não reconhece o usuário como sendo um usuário VIP
+7.2.4 - O sistema não libera o acesso ao andar desejado
+7.2.5 - O sistema aguarda uma nova seleção de andar por parte do usuário.
 ```
