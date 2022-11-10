@@ -1,4 +1,4 @@
-||CSU004 - Identifica Passageiro|
+||UC04 - Identifica Passageiro|
 |:--|--|
 Atores | Todos os usuários
 Sumário | Identificação facial no intuito de liberar andares
