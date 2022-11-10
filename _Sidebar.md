@@ -11,7 +11,7 @@
 
 ***
 
-* 🏷️ [**Especificação | CSU001**]()
+* 🏷️ [**Especificação | CSU001**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU001-%7C-Realiza-Cadastro)
 * 🏷️ [**Especificação | CSU002**]()
 * 🏷️ [**Especificação | CSU003**]()
 * 🏷️ [**Especificação | CSU004**]()
