@@ -16,8 +16,8 @@
 * 🏷️ [**Especificação | CSU003**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU003-%7C-Chamada-de-Elevador)
 * 🏷️ [**Especificação | CSU004**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU004-%7C-Identifica-Passageiro)
 * 🏷️ [**Especificação | CSU005**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU005-%7C-Pedir-Assist%C3%AAncia)
-* 🏷️ [**Especificação | CSU006**]()
-
+* 🏷️ [**Especificação | CSU006**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU006-%7C-Ativa-Modo-de-Emerg%C3%AAncia)
+* 🏷️ [**Especificação | CSU007**]()
 ***
 
 * 🗒 [**Diagrama de Classes**]()
@@ -30,6 +30,7 @@
 * 👤 [**Sequência CSU004**]()
 * 👤 [**Sequência CSU005**]()
 * 👤 [**Sequência CSU006**]()
+* 👤 [**Sequência CSU007**]()
 
 ***
 
