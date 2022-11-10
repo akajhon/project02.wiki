@@ -1,0 +1,1 @@
+![](https://github.com/akajhon/project02/blob/main/img/diagrama_de_classes.png?raw=true)
