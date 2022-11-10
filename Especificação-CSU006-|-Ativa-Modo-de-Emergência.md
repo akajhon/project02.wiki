@@ -14,7 +14,7 @@ Ponto de Extensão | Não há nenhum ponto de extensão
 2. O Sistema direciona o elevador ao andar mais próximo 
 3. O Sistema abre as portas do elevador.
 4. O Sistema detecta que o elevador está sem nenhum peso adicional.
-5. O Sistema fecha as portas até a emergência ser resolvida..
+5. O Sistema fecha as portas até a emergência ser resolvida.
 
 ```
 
