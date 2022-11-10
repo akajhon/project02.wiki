@@ -20,7 +20,7 @@
 * 🏷️ [**Especificação | CSU007**]()
 ***
 
-* 🗒 [**Diagrama de Classes**]()
+* 🗒 [**Diagrama de Classes**](https://github.com/akajhon/project02/wiki/Diagrama-de-Classes)
 
 ***
 
