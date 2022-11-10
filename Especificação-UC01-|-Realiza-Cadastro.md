@@ -1,4 +1,4 @@
-||CSU001 - Realiza Cadastro|
+||UC01 - Realiza Cadastro|
 |:--|--|
 Atores | Usuário Master, Usuário Controlador e Passageiro
 Sumário | Realizar cadastro no sistema
