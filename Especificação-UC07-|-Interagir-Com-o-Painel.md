@@ -1,4 +1,4 @@
-||CSU007 - Interagir Com o Painel|
+||UC07 - Interagir Com o Painel|
 |:--|--|
 Atores | Todos os Usuários
 Sumário | Interação com o painel dentro do elevador
