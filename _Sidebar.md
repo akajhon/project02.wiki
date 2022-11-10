@@ -11,13 +11,13 @@
 
 ***
 
-* 🏷️ [**Especificação | CSU001**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU001-%7C-Realiza-Cadastro)
-* 🏷️ [**Especificação | CSU002**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU002-%7C-Gerencia-Usu%C3%A1rios)
-* 🏷️ [**Especificação | CSU003**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU003-%7C-Chamada-de-Elevador)
-* 🏷️ [**Especificação | CSU004**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU004-%7C-Identifica-Passageiro)
-* 🏷️ [**Especificação | CSU005**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU005-%7C-Pedir-Assist%C3%AAncia)
-* 🏷️ [**Especificação | CSU006**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU006-%7C-Ativa-Modo-de-Emerg%C3%AAncia)
-* 🏷️ [**Especificação | CSU007**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU007-%7C-Interagir-Com-o-Painel)
+* 🏷️ [**Especificação | UC01**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-UC01-%7C-Realiza-Cadastro)
+* 🏷️ [**Especificação | UC02**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-UC02-%7C-Gerencia-Usu%C3%A1rios)
+* 🏷️ [**Especificação | UC03**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-UC03-%7C-Chamada-de-Elevador)
+* 🏷️ [**Especificação | UC04**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-UC04-%7C-Identifica-Passageiro)
+* 🏷️ [**Especificação | UC05**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-UC05-%7C-Pedir-Assist%C3%AAncia)
+* 🏷️ [**Especificação | UC06**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-UC06-%7C-Ativa-Modo-de-Emerg%C3%AAncia)
+* 🏷️ [**Especificação | UC07**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-UC07-%7C-Interagir-Com-o-Painel)
 ***
 
 * 🗒 [**Diagrama de Classes**](https://github.com/akajhon/project02/wiki/Diagrama-de-Classes)
