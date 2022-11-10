@@ -1,4 +1,4 @@
-||CSU006 - Ativa Modo de Emergência|
+||UC06 - Ativa Modo de Emergência|
 |:--|--|
 Atores | Sensores
 Sumário | Ativará modo de emergência em casos de urgências
