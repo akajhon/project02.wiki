@@ -14,7 +14,7 @@
 * 🏷️ [**Especificação | CSU001**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU001-%7C-Realiza-Cadastro)
 * 🏷️ [**Especificação | CSU002**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU002-%7C-Gerencia-Usu%C3%A1rios)
 * 🏷️ [**Especificação | CSU003**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU003-%7C-Chamada-de-Elevador)
-* 🏷️ [**Especificação | CSU004**]()
+* 🏷️ [**Especificação | CSU004**](https://github.com/akajhon/project02/wiki/Especifica%C3%A7%C3%A3o-CSU004-%7C-Identifica-Passageiro)
 * 🏷️ [**Especificação | CSU005**]()
 * 🏷️ [**Especificação | CSU006**]()
 
