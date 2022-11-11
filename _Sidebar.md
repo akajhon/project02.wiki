@@ -6,7 +6,6 @@
 
 ***
 
-* 📚 [**Dicionário de Dados**]()
 * 📝 [**Casos de Uso**](https://github.com/akajhon/project02/wiki/Casos-de-Uso)
 
 ***
