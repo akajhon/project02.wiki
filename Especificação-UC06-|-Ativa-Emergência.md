@@ -1,4 +1,4 @@
-|                   |                                                UC06 - Ativa Modo de Emergência                                          |
+|                   |                                                UC06 - Ativa Emergência                                                  |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Sensores                                                                                                                |
 | Sumário           | O Modo de Emergência é ativado em casos de urgência.                                                                    |
