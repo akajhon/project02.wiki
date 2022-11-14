@@ -1,3 +1,5 @@
+<div align="center">
+
 |                   |                                                UC04 - Identifica Passageiro                                             |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Todos os usuários                                                                                                       |
@@ -6,6 +8,9 @@
 | Pós-Condições     | O sistema irá liberar o acesso ao devido andar.                                                                         |
 | Ponto de Inclusão | Não há nenhum Ponto de Inclusão                                                                                         |
 | Ponto de Extensão | Não há nenhum Ponto de Extensão                                                                                         |
+
+</div>
+
 ----
 
 ### Fluxo Principal:
