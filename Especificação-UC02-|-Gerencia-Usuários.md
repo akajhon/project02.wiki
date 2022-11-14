@@ -1,3 +1,5 @@
+<div align="center">
+
 |                   |                                                UC02 - Gerencia Usuários                                                 |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Usuário Master/ Usuário Controlador                                                                                     |
@@ -6,6 +8,8 @@
 | Pós-Condições     | O Usuário poderá alterar os acessos de outros usuários.                                                                 |
 | Ponto de Inclusão | Não há nenhum Ponto de Inclusão                                                                                         |
 | Ponto de Extensão | Não há nenhum Ponto de Extensão                                                                                         |
+
+</div>
 
 ----
 
