@@ -1,4 +1,4 @@
-|                   |                                                UC03 - Chamada de Elevador                                               |
+|                   |                                                UC03 - Chama Elevador                                                    |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Todos os usuários                                                                                                       |
 | Sumário           | Chamada do elevador através de botoeira externa.                                                                        |
