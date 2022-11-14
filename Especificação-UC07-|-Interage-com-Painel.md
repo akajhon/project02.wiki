@@ -1,3 +1,5 @@
+<div align="center">
+
 |                   |                                                UC07 - Interage com Painel                                               |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Todos os Usuários                                                                                                       |
@@ -6,7 +8,9 @@
 | Pós-Condições     | O Sistema executa a ação desejada pelo usuário.                                                                         |
 | Ponto de Inclusão | Não há nenhum Ponto de Inclusão                                                                                         |
 | Ponto de Extensão | Não há nenhum Ponto de Extensão                                                                                         |
-----
+
+</div>
+
 
 ### Fluxo Principal:
 ```
