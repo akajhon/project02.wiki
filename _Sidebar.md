@@ -23,28 +23,28 @@
 
 ***
 
-* 👤 [**Sequência CSU001**]()
-* 👤 [**Sequência CSU002**]()
-* 👤 [**Sequência CSU003**]()
-* 👤 [**Sequência CSU004**]()
-* 👤 [**Sequência CSU005**]()
-* 👤 [**Sequência CSU006**]()
-* 👤 [**Sequência CSU007**]()
+* 👤 [**Sequência UC01**]()
+* 👤 [**Sequência UC02**]()
+* 👤 [**Sequência UC03**]()
+* 👤 [**Sequência UC04**]()
+* 👤 [**Sequência UC05**]()
+* 👤 [**Sequência UC06**]()
+* 👤 [**Sequência UC07**]()
 
 ***
 
-* 👨🏻‍🏫 [**Estado - Lavanderia**]()
-* 👨🏻‍🏫 [**Estado - Cliente**]()
-* 👨🏻‍🏫 [**Estado - Endereço**]()
-* 👨🏻‍🏫 [**Estado - Lavagem**]()
-* 👨🏻‍🏫 [**Estado - Pagamento**]()
-* 👨🏻‍🏫 [**Estado - Usuário**]()
+* 👨🏻‍🏫 [**Estado - Elevador**]()
+* 👨🏻‍🏫 [**Estado - Usuários**]()
+* 👨🏻‍🏫 [**Estado - Sensores**]()
+* 👨🏻‍🏫 [**Estado - Sala de Comando**]()
+* 👨🏻‍🏫 [**Estado - Botoeira**]()
+* 👨🏻‍🏫 [**Estado - Hotel**]()
 
 ***
 
 * 👩🏻‍💻 [**Atividade - Operação Completa**]()
-* 👩🏻‍💻 [**Atividade - Pagamento**]()
-* 👩🏻‍💻 [**Atividade - Cadastro**]()
+* 👩🏻‍💻 [**Atividade - Elevador**]()
+* 👩🏻‍💻 [**Atividade - Usuário**]()
 
 ***
 
