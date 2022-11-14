@@ -1,4 +1,4 @@
-|                   |                                                UC07 - Interage Com o Painel                                             |
+|                   |                                                UC07 - Interage com Painel                                               |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Todos os Usuários                                                                                                       |
 | Sumário           | Interação com o painel dentro do elevador.                                                                              |
