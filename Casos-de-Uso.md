@@ -1,1 +1,1 @@
-![](https://github.com/akajhon/project02/blob/main/img/casos_de_uso_.png?raw=true)
+![](https://github.com/akajhon/project02/blob/main/img/casos_de_uso_.png)
