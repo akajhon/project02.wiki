@@ -38,8 +38,8 @@
 * 👨🏻‍🏫 [**Estado - Sensores**](https://github.com/akajhon/project02/wiki/Diagrama-de-Estados-%7C-Sensores)
 * 👨🏻‍🏫 [**Estado - Botoeira**](https://github.com/akajhon/project02/wiki/Diagrama-de-Estados-%7C-Botoeira)
 * 👨🏻‍🏫 [**Estado - Hotel**](https://github.com/akajhon/project02/wiki/Diagrama-de-Estados-%7C-Hotel)
-* 👨🏻‍🏫 [**Estado - Sala de Comando**](https://github.com/akajhon/project02/wiki/Diagrama-de-Estados-%7C-Sala-de-Comando)
 * 👨🏻‍🏫 [**Estado - Logs**](https://github.com/akajhon/project02/wiki/Diagrama-de-Estados-%7C-Logs)
+* 👨🏻‍🏫 [**Estado - Sala de Comando**](https://github.com/akajhon/project02/wiki/Diagrama-de-Estados-%7C-Sala-de-Comando)
 
 ***
 
