@@ -43,16 +43,16 @@
 
 ***
 
-* 👩🏻‍💻 [**Atividade - Operação Completa**]()
-* 👩🏻‍💻 [**Atividade - Elevador**]()
-* 👩🏻‍💻 [**Atividade - Usuário**]()
+* 👩🏻‍💻 [**Atividade - Operação Completa**](https://github.com/akajhon/project02/wiki/Diagrama-de-Atividade-%7C-Opera%C3%A7%C3%A3o-Completa)
+* 👩🏻‍💻 [**Atividade - Elevador**](https://github.com/akajhon/project02/wiki/Diagrama-de-Atividade-%7C-Elevador)
+* 👩🏻‍💻 [**Atividade - Usuário**](https://github.com/akajhon/project02/wiki/Diagrama-de-Atividade-%7C-Usu%C3%A1rio)
 
 ***
 
-* 🔗 [**Componentes**]()
+* 🔗 [**Componentes**](https://github.com/akajhon/project02/wiki/Diagrama-de-Componentes)
 
 ***
 
-* 🛠 [**Implantação**]()
+* 🛠 [**Implantação**](https://github.com/akajhon/project02/wiki/Diagrama-de-Implanta%C3%A7%C3%A3o)
 
 ***
