@@ -36,9 +36,11 @@
 * 👨🏻‍🏫 [**Estado - Elevador**]()
 * 👨🏻‍🏫 [**Estado - Usuários**]()
 * 👨🏻‍🏫 [**Estado - Sensores**]()
-* 👨🏻‍🏫 [**Estado - Sala de Comando**]()
 * 👨🏻‍🏫 [**Estado - Botoeira**]()
 * 👨🏻‍🏫 [**Estado - Hotel**]()
+* 👨🏻‍🏫 [**Estado - Logs**]()
+* 👨🏻‍🏫 [**Estado - Sala de Comando**]()
+
 
 ***
 
