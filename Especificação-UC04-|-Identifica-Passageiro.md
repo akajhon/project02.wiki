@@ -1,7 +1,7 @@
 |                   |                                                UC04 - Identifica Passageiro                                             |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Todos os usuários                                                                                                       |
-| Sumário           | Identificação facial no intuito de liberar andares.                                                                     |
+| Sumário           | O Sistema realizar uma Identificação facial com o intuito de liberar andares VIP.                                       |
 | Pré-Condições     | O Usuário deverá ter seu cadastro realizado.                                                                            |
 | Pós-Condições     | O sistema irá liberar o acesso ao devido andar.                                                                         |
 | Ponto de Inclusão | Não há nenhum Ponto de Inclusão                                                                                         |
