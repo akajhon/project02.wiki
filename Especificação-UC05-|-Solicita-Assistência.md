@@ -1,4 +1,4 @@
-|                   |                                                UC05 - Pedir Assistência                                                 |
+|                   |                                                UC05 - Solicita Assistência                                              |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Usuário Controlador/ Usuário Master/ Equipe de assistência                                                              |
 | Sumário           | Solicitações de assistência ao elevador.                                                                                |
