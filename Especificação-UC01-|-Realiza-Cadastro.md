@@ -1,3 +1,5 @@
+<div align="center">
+
 |                   |                                                UC01 - Realiza Cadastro                                                  |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Usuário Master, Usuário Controlador e Passageiro.                                                                       |
@@ -6,6 +8,9 @@
 | Pós-Condições     | Sistema armazena os dados do Usuário e libera os devidos acessos.                                                       |
 | Ponto de Inclusão | Não há nenhum Ponto de Inclusão                                                                                         |
 | Ponto de Extensão | Não há nenhum Ponto de Extensão                                                                                         |
+
+</div>
+
 ----
 
 ### Fluxo Principal:
