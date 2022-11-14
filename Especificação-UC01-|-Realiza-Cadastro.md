@@ -1,11 +1,11 @@
-||UC01 - Realiza Cadastro|
-|:--|--|
-Atores | Usuário Master, Usuário Controlador e Passageiro
-Sumário | Realiza cadastro no sistema
-Pré-Condições | Usuário deverá entrar em contato com o Usuário Master/Usuário Controlador
-Pós-Condições | Sistema armazena os dados do Usuário e libera os devidos acessos
-Ponto de Inclusão | Não há nenhum ponto de inclusão
-Ponto de Extensão | Não há nenhum ponto de extensão
+|                   |                                                UC01 - Realiza Cadastro                                                |
+|:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
+| Atores            | Usuário Master, Usuário Controlador e Passageiro.                                                                  |
+| Sumário           | Realizar o cadastro no Sistema                                                                                     |
+| Pré-Condições     | Usuário deverá entrar em contato com o Usuário Master/Usuário Controlador.          |
+| Pós-Condições     | Sistema armazena os dados do Usuário e libera os devidos acessos. |
+| Ponto de Inclusão | Não há nenhum Ponto de Inclusão                                                            |
+| Ponto de Extensão | Não há nenhum Ponto de Extensão                                                                                                                 |
 ----
 
 ### Fluxo Principal:
