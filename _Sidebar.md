@@ -6,6 +6,7 @@
 
 ***
 
+* 📓  [**Dicionário de Dados**](https://github.com/akajhon/project02/wiki/Dicion%C3%A1rio-de-Dados)
 * 📝 [**Casos de Uso**](https://github.com/akajhon/project02/wiki/Casos-de-Uso)
 
 ***
