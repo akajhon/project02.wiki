@@ -23,8 +23,10 @@
 ----
 ### Fluxo Alternativo:
 ```
+Não há Fluxo de Alternativo.
 ```
 ----
 ### Fluxo de Exceção:
 ```
+Não há Fluxo de Exceção.
 ```
