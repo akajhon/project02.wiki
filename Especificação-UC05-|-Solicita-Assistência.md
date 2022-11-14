@@ -1,11 +1,11 @@
-||UC05 - Pedir Assistência|
-|:--|--|
-Atores | Usuário Controlador, Usuário Master e Equipe de assistência
-Sumário | Solicita assistência ao elevador
-Pré-Condições | O Usuário deverá ter seu cadastro realizado
-Pós-Condições | O sistema irá liberar o acesso ao devido andar
-Ponto de Inclusão | Não há nenhum ponto de inclusão
-Ponto de Extensão | Não há nenhum ponto de extensão
+|                   |                                                UC05 - Pedir Assistência                                                 |
+|:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
+| Atores            | Usuário Controlador/ Usuário Master/ Equipe de assistência                                                              |
+| Sumário           | Solicitações de assistência ao elevador.                                                                                |
+| Pré-Condições     | O Usuário deve ter seu cadastro realizado.                                                                              |
+| Pós-Condições     | O sistema libera o acesso ao andar em que a assistência foi solicitada.                                                 |
+| Ponto de Inclusão | Não há nenhum Ponto de Inclusão                                                                                         |
+| Ponto de Extensão | Não há nenhum Ponto de Extensão                                                                                         |
 ----
 
 ### Fluxo Principal:
@@ -20,8 +20,16 @@ Ponto de Extensão | Não há nenhum ponto de extensão
 
 ----
 ### Fluxo Alternativo:
-` `
-
+```
+3.1.1 - A Equipe de assistência não confirma a possibilidade de assistência.
+3.1.2 - O Usuário Controlador restringe o uso do elevador até a disponibilidade da equipe de assistência.
+3.1.3 - Quando disponível, a Equipe de assistência executa a assistência.
+3.1.4 - Retorna ao passo 6 do Fluxo Principal.
+```
 ----
 ### Fluxo de Exceção:
-` `
+```
+5.1.1 - A Equipe de Assistência não é capaz de regularizar o Elevador em questão.
+5.1.2 - O Usuário Controlador mantém o acesso ao elevador restringido até a conclusão das atividades de assistência.
+5.1.3 - Retorna ao passo 6 do Fluxo Principal.
+```
