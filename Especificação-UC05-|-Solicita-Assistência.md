@@ -1,3 +1,5 @@
+<div align="center">
+
 |                   |                                                UC05 - Solicita Assistência                                              |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Usuário Controlador/ Usuário Master/ Equipe de assistência                                                              |
@@ -6,6 +8,9 @@
 | Pós-Condições     | O sistema libera o acesso ao andar em que a assistência foi solicitada.                                                 |
 | Ponto de Inclusão | Não há nenhum Ponto de Inclusão                                                                                         |
 | Ponto de Extensão | Não há nenhum Ponto de Extensão                                                                                         |
+
+</div>
+
 ----
 
 ### Fluxo Principal:
