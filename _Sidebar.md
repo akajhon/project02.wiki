@@ -23,13 +23,13 @@
 
 ***
 
-* 👤 [**Sequência UC01**]()
-* 👤 [**Sequência UC02**]()
-* 👤 [**Sequência UC03**]()
-* 👤 [**Sequência UC04**]()
-* 👤 [**Sequência UC05**]()
-* 👤 [**Sequência UC06**]()
-* 👤 [**Sequência UC07**]()
+* 👤 [**Sequência UC01**](https://github.com/akajhon/project02/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC01-%7C-Realiza-Cadastro)
+* 👤 [**Sequência UC02**](https://github.com/akajhon/project02/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC02-%7C-Gerencia-Usu%C3%A1rios)
+* 👤 [**Sequência UC03**](https://github.com/akajhon/project02/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC03-%7C-Chama-Elevador)
+* 👤 [**Sequência UC04**](https://github.com/akajhon/project02/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC04-%7C-Identifica-Passageiro)
+* 👤 [**Sequência UC05**](https://github.com/akajhon/project02/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC05-%7C-Solicita-Assist%C3%AAncia)
+* 👤 [**Sequência UC06**](https://github.com/akajhon/project02/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC06-%7C-Ativa-Emerg%C3%AAncia)
+* 👤 [**Sequência UC07**](https://github.com/akajhon/project02/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC07-%7C-Interage-com-Painel)
 
 ***
 
