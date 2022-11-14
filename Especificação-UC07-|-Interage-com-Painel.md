@@ -1,11 +1,11 @@
-||UC07 - Interagir Com o Painel|
-|:--|--|
-Atores | Todos os Usuários
-Sumário | Interação com o painel dentro do elevador
-Pré-Condições | O Usuário deverá estar dentro do elevador
-Pós-Condições | O Sistema executa a ação desejada pelo usuário
-Ponto de Inclusão | Não há nenhum ponto de inclusão
-Ponto de Extensão | Não há ponto de extensão
+|                   |                                                UC07 - Interage Com o Painel                                             |
+|:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
+| Atores            | Todos os Usuários                                                                                                       |
+| Sumário           | Interação com o painel dentro do elevador.                                                                              |
+| Pré-Condições     | O Usuário deve estar dentro do elevador.                                                                                |
+| Pós-Condições     | O Sistema executa a ação desejada pelo usuário.                                                                         |
+| Ponto de Inclusão | Não há nenhum Ponto de Inclusão                                                                                         |
+| Ponto de Extensão | Não há nenhum Ponto de Extensão                                                                                         |
 ----
 
 ### Fluxo Principal:
@@ -17,8 +17,9 @@ Ponto de Extensão | Não há ponto de extensão
 
 ----
 ### Fluxo Alternativo:
-` `
-
+```
+```
 ----
 ### Fluxo de Exceção:
-` `
+```
+```
