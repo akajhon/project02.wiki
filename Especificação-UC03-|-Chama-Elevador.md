@@ -1,11 +1,11 @@
-||UC03 - Chamada de Elevador|
-|:--|--|
-Atores | Todos os usuários
-Sumário | Chamada do elevador através de botoeira externa
-Pré-Condições | O Usuário deve estar em frente ao elevador
-Pós-Condições | O Usuário será transportado para o devido local
-Ponto de Inclusão | Não há nenhum ponto de inclusão
-Ponto de Extensão | UC04 - Identifica passageiro
+|                   |                                                UC03 - Chamada de Elevador                                               |
+|:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
+| Atores            | Todos os usuários                                                                                                       |
+| Sumário           | Chamada do elevador através de botoeira externa.                                                                        |
+| Pré-Condições     | O Usuário deve estar em frente ao elevador.                                                                             |
+| Pós-Condições     | O Usuário será transportado para o devido andar especificado                                                            |
+| Ponto de Inclusão | Não há nenhum Ponto de Inclusão                                                                                         |
+| Ponto de Extensão | UC04 - Identifica passageiro                                                                                            |
 ----
 
 ### Fluxo Principal:
