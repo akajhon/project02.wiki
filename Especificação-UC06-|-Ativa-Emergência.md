@@ -1,3 +1,5 @@
+<div align="center">
+
 |                   |                                                UC06 - Ativa Emergência                                                  |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
 | Atores            | Sensores                                                                                                                |
@@ -6,6 +8,9 @@
 | Pós-Condições     | Os sensores devem acionar caso ocorra uma urgência.                                                                     |
 | Ponto de Inclusão | Não há nenhum Ponto de Inclusão                                                                                         |
 | Ponto de Extensão | Não há nenhum Ponto de Extensão                                                                                         |
+
+</div>
+
 ----
 
 ### Fluxo Principal:
