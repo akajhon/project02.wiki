@@ -23,7 +23,7 @@
 ----
 ### Fluxo de Exceção:
 ```
-4.1.1 - O Sistema falha ao registrar as ações realizadas pelo Usuário Controlador em logs auditáveis.
-4.1.2 - O Usuário Controlador deve auditar as logs e entender o motivo da falha.
-4.1.3 - Retorna ao passo 2 do Fluxo Principal.
+4.1.1 - O sistema falha ao registrar as ações realizadas pelo Usuário Controlador em logs auditáveis.
+4.1.2 - O sistema retorna mensagem de falha.
+4.1.3 - Retorna ao passo 3 do Fluxo Principal.
 ```
