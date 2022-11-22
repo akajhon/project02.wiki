@@ -2,7 +2,7 @@
 
 |                   |                                                UC03 - Chama Elevador                                                    |
 |:-----------------:|:-----------------------------------------------------------------------------------------------------------------------:|
-| Atores            | Passageiro VIP, Passageiro Comum, Sensores                                                                                                       |
+| Atores            | Passageiro VIP, Passageiro Comum                                                                                                       |
 | Sumário           | Chamada do elevador através de botoeira externa.                                                                        |
 | Pré-Condições     | O Passageiro VIP/Comum deve estar em frente ao elevador.                                                                             |
 | Pós-Condições     | O Passageiro VIP/Comum será transportado para o devido andar especificado                                                            |
@@ -20,7 +20,7 @@
 3. O Sistema direciona o elevador até o andar em que o usuário está.
 4. O Sistema abre a porta do elevador.
 5. O Passageiro VIP/Comum acessa o elevador.
-6. Os Sensores verificam o limite de peso.
+6. O Sistema do Elevador verifica peso
 7. O Passageiro VIP/Comum seleciona o andar desejado no painel interno.
 8. O Sistema exibe o andar escolhido no display interno.
 9. O Sistema direciona o Passageiro VIP/Comum até o andar desejado
