@@ -46,7 +46,7 @@
 
 * 👩🏻‍💻 [**Atividade - Operação Completa**](https://github.com/akajhon/project02/wiki/Diagrama-de-Atividade-%7C-Opera%C3%A7%C3%A3o-Completa)
 * 👩🏻‍💻 [**Atividade - Assistência**](https://github.com/akajhon/project02/wiki/Diagrama-de-Atividade-%7C-Assist%C3%AAncia)
-* 👩🏻‍💻 [**Atividade - Emergência**](https://github.com/akajhon/project02/wiki/Diagrama-de-Atividade-%7C-Usu%C3%A1rio)
+* 👩🏻‍💻 [**Atividade - Emergência**](https://github.com/akajhon/project02/wiki/Diagrama-de-Atividade-%7C-Emerg%C3%AAncia)
 
 ***
 
