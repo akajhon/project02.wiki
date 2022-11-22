@@ -31,8 +31,3 @@
 1.1.3 - O Sistema abre as portas de todos os elevadores.
 1.1.4 - O Sistema aguarda até o fim do foco de incêndio.
 ```
-----
-### Fluxo de Exceção:
-```
-?
-```
