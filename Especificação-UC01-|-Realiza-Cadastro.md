@@ -27,10 +27,8 @@
 ----
 ### Fluxo Alternativo:
 ```
-3.1 - O Usuário Controlador/Passageiro VIP não preenche o formulário completamente.
-3.1.2 - O Usuário Master envia ao Sistema
-3.1.3 - O sistema não valida os dados passados.
-3.1.4 - O Usuário Controlador/Passageiro VIP não tem acessos liberados.
+3.1 - O Usuário Controlador/Passageiro VIP não preenche o formulário corretamente.
+3.1.4 - O Usuário Master recusa o cadastro e informa Usuário Controlador e Passageiro VIP para enviar os dados corretamente.
 3.1.5 - Retorna ao passo 2 do Fluxo Principal.
 ```
 ----
