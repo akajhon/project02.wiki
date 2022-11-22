@@ -29,8 +29,3 @@
 3.1.2 - O sistema não conduz o elevador para o andar desejado.
 3.1.3 - Retorna ao passo 1 do Fluxo Principal.
 ```
-----
-### Fluxo de Exceção:
-```
-Não há Fluxo de Exceção.
-```
