@@ -1,0 +1,1 @@
+![](https://github.com/akajhon/project02/blob/main/img/atividades_Assistencia.png)
