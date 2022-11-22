@@ -1,1 +1,1 @@
-..
+![](https://github.com/akajhon/project02/blob/main/img/atividades_completa.png)
