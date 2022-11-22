@@ -1,1 +1,1 @@
-![](https://github.com/akajhon/project02/blob/main/img/diagrama_sequencia_uc01.png?raw=true)
+![](https://github.com/akajhon/project02/blob/main/img/diagrama_seq_uc01.png?raw=true)
