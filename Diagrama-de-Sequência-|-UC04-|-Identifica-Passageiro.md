@@ -1,1 +1,1 @@
-..
+![](https://github.com/akajhon/project02/blob/main/img/diargama_seq_uc4.png?raw=true)
