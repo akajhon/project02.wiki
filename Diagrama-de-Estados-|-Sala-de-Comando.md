@@ -1,1 +1,1 @@
-..
+![](https://github.com/akajhon/project02/blob/main/img/Estados_Sala_de_comando.png)
