@@ -1,1 +1,1 @@
-..
+![](https://github.com/akajhon/project02/blob/main/img/diagrama_seq_uc6.png?raw=true)
