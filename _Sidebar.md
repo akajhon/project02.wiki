@@ -35,7 +35,7 @@
 ***
 
 * 👨🏻‍🏫 [**Estado - Elevador**](https://github.com/akajhon/project02/wiki/Diagrama-de-Estados-%7C-Elevador)
-* 👨🏻‍🏫 [**Estado - Usuário Comum**](https://github.com/akajhon/project02/wiki/Diagrama-de-Estados-%7C-Usu%C3%A1rios)
+* 👨🏻‍🏫 [**Estado - Usuário Comum**](https://github.com/akajhon/project02/wiki/Diagrama-de-Estados-%7C-Usu%C3%A1rio-Comum)
 * 👨🏻‍🏫 [**Estado - Usuário Controlador**](https://github.com/akajhon/project02/wiki/Diagrama-de-Estados-%7C-Usu%C3%A1rios)
 * 👨🏻‍🏫 [**Estado - Usuário Master**](https://github.com/akajhon/project02/wiki/Diagrama-de-Estados-%7C-Usu%C3%A1rios)
 * 👨🏻‍🏫 [**Estado - Sensores**](https://github.com/akajhon/project02/wiki/Diagrama-de-Estados-%7C-Sensores)
